@@ -12,13 +12,13 @@ AI engineer in New Delhi. I build multi-agent systems, RAG pipelines and LLM eva
 ### Tech stack
 
 **Languages & Frameworks**<br>
-<img src="./assets/stack-lang-v3.svg" height="48" alt="Python, TypeScript, FastAPI, Django, React, Next.js, Node.js, SQLAlchemy, Pydantic">
+<img src="./assets/stack-lang-v4.svg" alt="Python, TypeScript, FastAPI, Django, React, Next.js, Node.js, SQLAlchemy, Pydantic">
 
 **AI / ML**<br>
-<img src="./assets/stack-ai-v3.svg" height="48" alt="LangChain, LangGraph, MCP, PyTorch, scikit-learn">
+<img src="./assets/stack-ai-v4.svg" alt="LangChain, LangGraph, MCP, PyTorch, scikit-learn">
 
 **Databases**<br>
-<img src="./assets/stack-db-v3.svg" height="48" alt="PostgreSQL, MongoDB, Redis, Qdrant, Neo4j">
+<img src="./assets/stack-db-v4.svg" alt="PostgreSQL, MongoDB, Redis, Qdrant, Neo4j">
 
 **Cloud & DevOps**<br>
-<img src="./assets/stack-ops-v3.svg" height="48" alt="Docker, AWS, Azure, Vercel, Heroku, GitHub Actions, Playwright, Pytest, Prometheus">
+<img src="./assets/stack-ops-v4.svg" alt="Docker, AWS, Azure, Vercel, Heroku, GitHub Actions, Playwright, Pytest, Prometheus">
