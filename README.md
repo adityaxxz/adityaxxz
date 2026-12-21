@@ -5,7 +5,7 @@
 <a href="https://adxra.me"><img src="./assets/btn-site-v4.svg" height="44" alt="Website: adxra.me"></a>
 <a href="https://linkedin.com/in/ad101ra"><img src="./assets/btn-linkedin-v4.svg" height="44" alt="LinkedIn"></a>
 <a href="https://x.com/0xAdra"><img src="./assets/btn-x-v4.svg" height="44" alt="X: @0xAdra"></a>
-<a href="https://leetcode.com/ad101ra"><img src="./assets/btn-leetcode-v4.svg" height="44" alt="LeetCode"></a>
+<a href="https://leetcode.com/ad101ra"><img src="./assets/btn-leetcode-v5.svg" height="44" alt="LeetCode"></a>
 
 ### Tech stack
 
