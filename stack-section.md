@@ -1,0 +1,37 @@
+### Tech stack
+
+**Languages & Frameworks**<br>
+<a href="https://www.python.org"><img src="./assets/badges/python.svg" height="38" alt="Python"></a>
+<a href="https://www.typescriptlang.org"><img src="./assets/badges/typescript.svg" height="38" alt="TypeScript"></a>
+<a href="https://fastapi.tiangolo.com"><img src="./assets/badges/fastapi.svg" height="38" alt="FastAPI"></a>
+<a href="https://www.djangoproject.com"><img src="./assets/badges/django.svg" height="38" alt="Django"></a>
+<a href="https://react.dev"><img src="./assets/badges/react.svg" height="38" alt="React"></a>
+<a href="https://nextjs.org"><img src="./assets/badges/next-js.svg" height="38" alt="Next.js"></a>
+<a href="https://nodejs.org"><img src="./assets/badges/node-js.svg" height="38" alt="Node.js"></a>
+<a href="https://www.sqlalchemy.org"><img src="./assets/badges/sqlalchemy.svg" height="38" alt="SQLAlchemy"></a>
+<a href="https://docs.pydantic.dev"><img src="./assets/badges/pydantic.svg" height="38" alt="Pydantic"></a>
+
+**AI / ML**<br>
+<a href="https://www.langchain.com"><img src="./assets/badges/langchain.svg" height="38" alt="LangChain"></a>
+<a href="https://www.langchain.com/langgraph"><img src="./assets/badges/langgraph.svg" height="38" alt="LangGraph"></a>
+<a href="https://modelcontextprotocol.io"><img src="./assets/badges/mcp.svg" height="38" alt="MCP"></a>
+<a href="https://pytorch.org"><img src="./assets/badges/pytorch.svg" height="38" alt="PyTorch"></a>
+<a href="https://scikit-learn.org"><img src="./assets/badges/scikit-learn.svg" height="38" alt="scikit-learn"></a>
+
+**Databases**<br>
+<a href="https://www.postgresql.org"><img src="./assets/badges/postgresql.svg" height="38" alt="PostgreSQL"></a>
+<a href="https://www.mongodb.com"><img src="./assets/badges/mongodb.svg" height="38" alt="MongoDB"></a>
+<a href="https://redis.io"><img src="./assets/badges/redis.svg" height="38" alt="Redis"></a>
+<a href="https://qdrant.tech"><img src="./assets/badges/qdrant.svg" height="38" alt="Qdrant"></a>
+<a href="https://neo4j.com"><img src="./assets/badges/neo4j.svg" height="38" alt="Neo4j"></a>
+
+**Cloud & DevOps**<br>
+<a href="https://www.docker.com"><img src="./assets/badges/docker.svg" height="38" alt="Docker"></a>
+<a href="https://aws.amazon.com"><img src="./assets/badges/aws.svg" height="38" alt="AWS"></a>
+<a href="https://azure.microsoft.com"><img src="./assets/badges/azure.svg" height="38" alt="Azure"></a>
+<a href="https://vercel.com"><img src="./assets/badges/vercel.svg" height="38" alt="Vercel"></a>
+<a href="https://www.heroku.com"><img src="./assets/badges/heroku.svg" height="38" alt="Heroku"></a>
+<a href="https://github.com/features/actions"><img src="./assets/badges/github-actions.svg" height="38" alt="GitHub Actions"></a>
+<a href="https://playwright.dev"><img src="./assets/badges/playwright.svg" height="38" alt="Playwright"></a>
+<a href="https://docs.pytest.org"><img src="./assets/badges/pytest.svg" height="38" alt="Pytest"></a>
+<a href="https://prometheus.io"><img src="./assets/badges/prometheus.svg" height="38" alt="Prometheus"></a>
